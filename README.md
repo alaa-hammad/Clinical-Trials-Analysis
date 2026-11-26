@@ -37,7 +37,6 @@ Turn thousands of rows of registry data into a clear picture using Excel for cle
 | File | Description |
 |---|---|
 | `ClinicalTrials_Portfolio_Analysis.xlsx` | Cleaned data, pivot tables, KPIs and a one-page dashboard with six charts |
-| `cleaned_data.csv` | Cleaned dataset |
 | `Portfolio_Writeup.docx` | Full project write-up |
 | `Dashboard_Full.png` | Dashboard image |
 
