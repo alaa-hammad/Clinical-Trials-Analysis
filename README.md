@@ -2,11 +2,11 @@
 
 A data analysis project on public ClinicalTrials.gov data: who runs clinical research, which phases and conditions dominate, where trials happen, and how the field has grown.
 
-![Dashboard](Dashboard_Full.png)
+![Dashboard](Dashboard_Full.jpg)
 
 ## Goal
 
-Turn thousands of rows of registry data into a clear picture using Excel for cleaning, analysis and the final dashboard.
+Turn thousands of rows of registry data into a clear picture, using Excel for cleaning, analysis and the final dashboard.
 
 ## Data source
 
@@ -38,7 +38,7 @@ Turn thousands of rows of registry data into a clear picture using Excel for cle
 |---|---|
 | `ClinicalTrials_Portfolio_Analysis.xlsx` | Cleaned data, pivot tables, KPIs and a one-page dashboard with six charts |
 | `Portfolio_Writeup.docx` | Full project write-up |
-| `Dashboard_Full.png` | Dashboard image |
+| `Dashboard_Full.jpg` | Dashboard image |
 
 ## Next steps
 
